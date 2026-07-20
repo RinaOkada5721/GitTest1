@@ -4,7 +4,7 @@
   <Header>
     <Version val="14111.00"/>
     <WithIsn val="Y"/>
-    <LastIsn val="1"/>
+    <LastIsn val="2"/>
     <LastIsnFolder val="0"/>
   </Header>
 
@@ -16,6 +16,16 @@
           <Picture id="157" valUnicode="20"/>
           <Size id="174" val="20"/>
           <_Flip id="194"/>
+        </PropertyList>
+      </Object>
+      <Object id="2" name="モデル２">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="10"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="10"/>
+          <_Negative id="192"/>
+          <_FieldStyle id="276" val="1"/>
         </PropertyList>
       </Object>
     </Models>
